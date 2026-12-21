@@ -1,0 +1,70 @@
+{
+  "split": "test",
+  "weights": "C:\\Users\\Hasan\\.gemini\\antigravity\\scratch\\xray-baggage-detection\\weights\\best.pt",
+  "imgsz": 640,
+  "overall": {
+    "precision": 0.8825,
+    "recall": 0.8583,
+    "f1": 0.8703,
+    "mAP50": 0.8968,
+    "mAP50_95": 0.4149
+  },
+  "speed_ms": {
+    "preprocess": 0.66,
+    "inference": 4.61,
+    "loss": 0.0,
+    "postprocess": 0.37
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "class_name": "Folding_Knife",
+      "class_label_tr": "Katlanabilir Bıçak (Folding Knife)",
+      "precision": 0.8904,
+      "recall": 0.8812,
+      "f1": 0.8858,
+      "mAP50": 0.9146,
+      "mAP50_95": 0.4243
+    },
+    {
+      "class_id": 1,
+      "class_name": "Straight_Knife",
+      "class_label_tr": "Düz Bıçak (Straight Knife)",
+      "precision": 0.8458,
+      "recall": 0.6553,
+      "f1": 0.7385,
+      "mAP50": 0.7819,
+      "mAP50_95": 0.2977
+    },
+    {
+      "class_id": 2,
+      "class_name": "Scissor",
+      "class_label_tr": "Makas (Scissor)",
+      "precision": 0.9738,
+      "recall": 0.9864,
+      "f1": 0.9801,
+      "mAP50": 0.9888,
+      "mAP50_95": 0.5095
+    },
+    {
+      "class_id": 3,
+      "class_name": "Utility_Knife",
+      "class_label_tr": "Maket Bıçağı (Utility Knife)",
+      "precision": 0.8383,
+      "recall": 0.8455,
+      "f1": 0.8419,
+      "mAP50": 0.8483,
+      "mAP50_95": 0.4158
+    },
+    {
+      "class_id": 4,
+      "class_name": "Multi-tool_Knife",
+      "class_label_tr": "Çok Amaçlı Çakı (Multi-tool Knife)",
+      "precision": 0.8644,
+      "recall": 0.9233,
+      "f1": 0.8929,
+      "mAP50": 0.9503,
+      "mAP50_95": 0.4269
+    }
+  ]
+}

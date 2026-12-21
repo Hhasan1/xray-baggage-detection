@@ -1,0 +1,10 @@
+{
+  "base_model": "yolo11s.pt",
+  "epochs": 40,
+  "imgsz": 640,
+  "batch": 16,
+  "device": "0",
+  "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "run_dir": "C:\\Users\\Hasan\\.gemini\\antigravity\\scratch\\xray-baggage-detection\\runs\\detect\\opixray_yolo11s",
+  "best_weights": "C:\\Users\\Hasan\\.gemini\\antigravity\\scratch\\xray-baggage-detection\\weights\\best.pt"
+}
